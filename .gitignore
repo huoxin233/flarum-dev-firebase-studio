@@ -1,0 +1,28 @@
+.DS_Store
+Thumbs.db
+.vagrant
+config.php
+.idea
+vendor
+server
+core
+studio.json
+composer.lock
+
+# --- Project IDX & Environment ---
+.idx/.data
+
+# --- Flarum Core Skeleton ---
+vendor/
+storage/
+public/
+flarum
+site.php
+extend.php
+config.php
+composer.lock
+composer.json
+CHANGELOG.md
+LICENSE
+.nginx.conf
+.editorconfig

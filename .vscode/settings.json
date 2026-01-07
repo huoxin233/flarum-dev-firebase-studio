@@ -7,10 +7,10 @@
             "previewLimit": 50,
             "server": "localhost",
             "port": 3306,
-            "driver": "MariaDB",
+            "driver": "MySQL",
             "name": "mysql",
-            "database": "test",
-            "username": "user",
+            "database": "flarum",
+            "username": "root",
             "password": ""
         }
     ]
